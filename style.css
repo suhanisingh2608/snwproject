@@ -1,0 +1,149 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  color: #333;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #46b05e;
+  color: white;
+  padding: 1rem 2rem;
+
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+
+}
+
+
+.nav ul {
+  display: flex;
+  list-style: none;
+}
+
+.nav li {
+  margin-left: 1.5rem;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+  
+}
+
+
+.hero {
+  background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 5rem 2rem;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.4);
+  display: inline-block;
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 1.5rem;
+  background-color: #46b05e;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background-color: #3a974e;
+}
+
+
+.tips {
+  padding: 3rem 2rem;
+  background-color: #f7fdf9;
+  text-align: center;
+}
+
+.tips-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.tip-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 300px;
+  padding: 1rem;
+}
+
+.tip-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.tip-card h3 {
+  margin: 1rem 0 0.5rem;
+  color: #2a7a3b;
+}
+
+
+.meals {
+  padding: 3rem 2rem;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.meal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.meal-item {
+  background: #dfffe4;
+  padding: 2rem;
+  border-radius: 10px;
+  font-weight: bold;
+   cursor: pointer; 
+}
+
+.meal-item:hover {
+  background: #b9f5c8;
+  transform: scale(1.05); 
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+
+.footer {
+  text-align: center;
+  background: #46b05e;
+  color: white;
+  padding: 1rem;
+  margin-top: 2rem;
+}
